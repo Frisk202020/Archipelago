@@ -7,12 +7,18 @@
 - Un client Archipelago (0.6.7 ou plus)
 - [Splasher Archipelago](https://github.com/Frisk202020/SplasherArchipelago/releases/)
 
-*L'implémentation n'a actuellement été testée que sur Windows (11), même si il ne devrait pas y avoir de problème puisque `BepInEx` est multi-plateforme. De plus, puisque ce jeu n'est publié que sur Steam (et sur console), nous assumerons ici que le jeu est installé via Steam*.
+*Ce monde n'est pour l'instant compatible qu'avec Windows ou Linux. De plus, puisque ce jeu n'est publié que sur Steam (et sur console), nous assumerons ici que le jeu est installé via Steam*.
 
 ## Étapes d'installation
 
-- Tout d'abord, téléchargez `BepInEx` [dernière version (v.5.4.23)](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) (winx64 pour windows). Il permet de charger des mods, dont en l'occurrence `Splasher Archipelago`.
-- Extrayez le contenu obtenu dans le dossier racine de Splasher (par défaut : `C:\Program Files (x86)\Steam\steamapps\common\Splasher`)
+### Mise en place du jeu **pour une installation Linux** (passez si vous êtes sur Windows)
+
+### Mise en place de BepInEx
+
+- Tout d'abord, téléchargez le paquet **win64** de `BepInEx` [dernière version (v.5.4.23)](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5). Il permet de charger des mods, dont en l'occurrence `Splasher Archipelago`.
+
+- Extrayez le contenu obtenu dans le dossier racine de Splasher (rappel : accédez aux fichiers du jeu depuis Steam avec **Parcourir les fichiers locaux**)
+
 - Lancez le jeu une première fois : cela initialisera `BepInEx`, en particulier, un dossier `plugins` devrait être créé dans `BepInEx`
 
 ### Mise en place du patch
@@ -26,8 +32,8 @@
 
 Archipelago modifie certains sprites et textes, qu'il est nécessaire d'installer. Tout est inclut dans l'archive du client, il faut juste placer les fichiers au bon endroit :
 
-- Déplacez tout le contenu du dossier `assets` dans `\BepInEx\assets` (créez un dossier si nécessaire)
-- Déplacez tout le contenu du dossier `languages` dans `<Splasher>\Splasher_Data\StreamingAssets\Languages`
+- Déplacez tout le contenu du dossier `assets` dans `<Splasher>/BepInEx/assets` (créez un dossier si nécessaire)
+- Déplacez tout le contenu du dossier `languages` dans `<Splasher>/Splasher_Data/StreamingAssets/Languages`
 
 Enfin, vous pouvez vous lancer le jeu et sonner la cloche de la Secrétaire pour vous connecter à Archipelago et lancer le mod. Vous pouvez vous assurer que tout c'est bien passé en sonnant la cloche de nouveau, la Secrétaire vous confirmera qu'Archipelago est lancé.
 

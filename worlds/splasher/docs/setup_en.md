@@ -7,15 +7,27 @@
 - Archipelago Client (0.6.7 or later)
 - [Splasher Archipelago](https://github.com/Frisk202020/SplasherArchipelago/releases/)
 
-*The game is currently only tested on Windows (though you should not have any issue since `BepInEx` is cross-platform). Furthermore, as the game was only released on Steam (and consoles), we'll assume the game is installed in default Steam folders*.
+*This world currently only support Windows and Linux installation. Furthermore, as the game was only released on Steam (and consoles), we'll assume the game is installed in default Steam folders*.
 
 ## Installation procedures
 
+### Setting up the game **for Linux installation** (skip otherwise)
+
+The default Linux build of *Splasher* is not compatible with BepInEx (our mod loader). You'll need to use *Proton* to run the emulated Windows build of the game (which is why you use Windows build of BepInEx later). **It is possible to use this build directly from Steam :**
+
+- Open Steam and go to the game's page in your library
+- Go to **Properties** (gear icon) 
+- Set **Launch Options** to : `WINEDLLOVERRIDES="winhttp=n,b" %command%`
+- Go to **Compatibility** tab
+- Select *Proton (Stable)* as your **Compatibility tool**
+- If needed, update your game files afterwards (this will replace your current installation with the Windows build)
+
 ### Setting up BepInEx
 
-- First, download `BepInEx` [latest release (v.5.4.23)](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) (winx64 for windows). It is a mod loader that will allow to load *Archipelago* in the game.
-- Extract the obtained archive into Splasher's root folder (which should be located at `C:\Program Files (x86)\Steam\steamapps\common\Splasher`)
-- Launch the game a first time : it will initialize BepInEx, mainly, it should initialize a `plugins` folder inside \BepInEx.
+- First, download `BepInEx`'s [latest release (v.5.4.23)](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) **win64 build**. It is a mod loader that will allow to load *Archipelago* in the game.
+
+- Extract the obtained archive into Splasher's root folder (recall you can **Browse Local Files** from Steam)
+- Launch the game a first time : it will initialize BepInEx, mainly, it should initialize a `plugins` folder inside `<Splasher>/BepInEx`.
 
 ### Setting up the mod
 
@@ -26,8 +38,8 @@
 
 Archipelago implements new assets that need to be installed to ensure a flawless experience. These are shipped with the client, but need to be installed in specific locations.
 
-- Drag the contents of `assets` into `BepInEx\assets` (create folder if non-existent)
-- Drag the contents of `languages` into `<Splasher>\Splasher_Data\StreamingAssets\Languages`
+- Drag the contents of `assets` into `BepInEx/assets` (create folder if non-existent)
+- Drag the contents of `languages` into `<Splasher>/Splasher_Data/StreamingAssets/Languages`
 
 Once all of the above is done, you can launch the game and ring the assistant's bell : it should initiate a connection to the server, and if successful, initiate the mod ! You can ensure it works by ringing the Secretaire's bell, she should confirm Archipelago started properly.
 
